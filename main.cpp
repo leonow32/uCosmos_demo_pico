@@ -93,7 +93,7 @@ void sensor_task(run_mode_t run_mode) {
 			task_name = __func__;
 			break;
 	}
-}  
+}
 
 int main() {
 	stdio_init_all();
