@@ -9,6 +9,8 @@ running = True
 port_name = sys.argv[1] if len(sys.argv) > 1 else "COM1"
 is_connected = False
 
+print("Press CTRL-Q to exit")
+
 while running:
     try:
         with serial.Serial(port_name, 115200, timeout=0.1) as port:
