@@ -1,7 +1,9 @@
 #ifndef AES128_CONFIG_H_
 #define AES128_CONFIG_H_
+#include "_config/_config.h"
+#include <inttypes.h>
 
-#define AES128_CONFIG_VERSION				261116
+#define AES128_CONFIG_VERSION				261217
 
 #if PRODUCT_DEMO
 
