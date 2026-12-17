@@ -2,18 +2,30 @@
 	path = uCosmos
 	url = git@github.com:leonow32/uCosmos.git
 	branch = 5.6.0
+	update = merge
 [submodule "crc"]
 	path = crc
 	url = git@github.com:leonow32/crc.git
+	branch = main
+	update = merge
 [submodule "cipher_sbox"]
 	path = cipher_sbox
 	url = git@github.com:leonow32/cipher_sbox.git
+	branch = main
+	update = merge
 [submodule "cipher_aes128"]
 	path = cipher_aes128
 	url = git@github.com:leonow32/cipher_aes128.git
+	branch = main
+	update = merge
 [submodule "tools_rp"]
 	path = tools_rp
 	url = git@github.com:leonow32/tools_rp.git
+	branch = main
+	update = merge
 [submodule "tools_esp32"]
 	path = tools_esp32
 	url = git@github.com:leonow32/tools_esp32.git
+	branch = main
+	update = merge
+	
