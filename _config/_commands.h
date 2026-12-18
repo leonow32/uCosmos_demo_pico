@@ -17,6 +17,10 @@
 	#include "crc/crc_demo.h"
 #endif
 
+#if COMPONENT_FILTER_IIR
+	#include "filter_iir/iir_demo.h"
+#endif
+
 #if COMPONENT_TOOLS_ESP32
 	#include "tools_esp32/tools_esp32.h"
 #endif
@@ -38,6 +42,10 @@ const command_struct command_list[] = {
 
 	#if COMPONENT_CRC
 		#include "crc/crc_demo.hxx"
+	#endif
+
+	#if COMPONENT_FILTER_IIR
+		#include "filter_iir/iir_demo.hxx"
 	#endif
 
 	#if COMPONENT_TOOLS_ESP32

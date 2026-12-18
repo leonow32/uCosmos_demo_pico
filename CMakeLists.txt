@@ -46,6 +46,8 @@ add_executable(rp_ucosmos
     "crc/crc.cpp"
     "crc/crc_demo.cpp"
 
+    "filter_iir/iir_demo.cpp"
+
     "tools_rp/tools_rp.cpp"
 
     "uCosmos/commands.cpp"
