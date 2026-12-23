@@ -19,7 +19,7 @@
 
 	// Available console commands
 	#define USE_CMD_ALL						true			// Command "?" to display all the available commands
-	#define USE_CMD_EXIT					true			// Command "exit" to close the system
+	#define USE_CMD_EXIT					false			// Command "exit" to close the system
 	#define USE_CMD_TIME					true			// Command "time" to print the time
 	#define USE_CMD_COLORS					true			// Command "colors" to demonstrate how to use text color and formatting features 
 	#define USE_CMD_SLEEP					true			// Command "sleep" to demonstrate how to use hal_sleep()
