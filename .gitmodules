@@ -26,3 +26,7 @@
 	path = filter_iir
 	url = https://github.com/leonow32/filter_iir.git
 	branch = main
+[submodule "player"]
+	path = player
+	url = https://github.com/leonow32/player.git
+	branch = main
