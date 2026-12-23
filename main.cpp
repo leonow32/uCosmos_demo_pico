@@ -14,6 +14,10 @@
 	#include "crc/crc.h"
 #endif
 
+#if COMPONENT_PLAYER
+	#include "player/player.h"
+#endif
+
 #if COMPONENT_TOOLS_RP
 	#include "tools_rp/tools_rp.h"
 #endif
@@ -100,6 +104,10 @@ int main() {
 	sleep_ms(300);
 
 	uCosmos_init();
+
+	#if COMPONENT_PLAYER
+		player::init();
+	#endif
 
 	// LOGE("Error (red)");
 	// LOGW("Warning (yellow)");

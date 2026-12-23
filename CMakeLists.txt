@@ -48,6 +48,10 @@ add_executable(rp_ucosmos
 
     "filter_iir/iir_demo.cpp"
 
+    "player/player.cpp"
+    "player/player_demo.cpp"
+    "_config/player_melodies.cpp"
+
     "tools_rp/tools_rp.cpp"
 
     "uCosmos/commands.cpp"
@@ -85,6 +89,7 @@ target_link_libraries(rp_ucosmos
     hardware_irq
     hardware_timer
     hardware_psram            # Tylko RP235x
+    hardware_pwm
 )
 
 pico_add_extra_outputs(rp_ucosmos)
