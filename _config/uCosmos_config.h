@@ -3,7 +3,7 @@
 
 #define UCOSMOS_CONFIG_VERSION				261215
 
-#if PRODUCT_DEMO
+#if PRODUCT_DEMO || PRODUCT_DEMO_A || PRODUCT_DEMO_B
 
 	// Task manager config
 	#define TASK_MAXCOUNT					10				// Maximum number of tasks running simultaneously

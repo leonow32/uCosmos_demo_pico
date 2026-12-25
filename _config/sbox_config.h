@@ -1,11 +1,11 @@
 #ifndef SBOX_CONFIG_H_
 #define SBOX_CONFIG_H_
 #include "_config/_config.h"
-#include <inttypes.h>
+#include <stdint.h>
 
 #define SBOX_CONFIG_VERSION				261217
 
-#if PRODUCT_DEMO
+#if PRODUCT_DEMO || PRODUCT_DEMO_A || PRODUCT_DEMO_B
 
     constexpr uint8_t key_a[256] = { 
     //     0     1     2     3     4     5     6     7     8     9     A     B     C     D     E     F
