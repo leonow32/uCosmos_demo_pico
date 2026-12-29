@@ -64,39 +64,30 @@ void hello_task(run_mode_t run_mode) {
 }
 
 void clock_task(run_mode_t run_mode) {
-	switch(run_mode) {
-		case os_run:
-			hal_sleep(1);
-			break;
-
-		case os_id:
-			task_name = __func__;
-			break;
+	if(run_mode == os_run) {
+		hal_sleep(1);
 	}
+	else if(run_mode == os_id) {
+        task_name = __func__;
+    }
 }
 
 void display_task(run_mode_t run_mode) {
-	switch(run_mode) {
-		case os_run:
-			hal_sleep(3);
-			break;
-
-		case os_id:
-			task_name = __func__;
-			break;
+	if(run_mode == os_run) {
+		hal_sleep(3);
 	}
+	else if(run_mode == os_id) {
+        task_name = __func__;
+    }
 }
 
 void sensor_task(run_mode_t run_mode) {
-	switch(run_mode) {
-		case os_run:
-			hal_sleep(50);
-			break;
-
-		case os_id:
-			task_name = __func__;
-			break;
+	if(run_mode == os_run) {
+		hal_sleep(50);
 	}
+	else if(run_mode == os_id) {
+        task_name = __func__;
+    }
 }
 
 int main() {
