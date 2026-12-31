@@ -30,3 +30,7 @@
 	path = player
 	url = https://github.com/leonow32/player.git
 	branch = main
+[submodule "storage"]
+	path = storage
+	url = https://github.com/leonow32/storage.git
+	branch = main

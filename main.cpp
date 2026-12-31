@@ -18,6 +18,14 @@
 	#include "player/player.h"
 #endif
 
+#if COMPONENT_STORAGE
+	#include "storage/storage.h"
+#endif
+
+#if COMPONENT_TOOLS_ESP32
+	#include "tools_esp32/tools_esp32.h"
+#endif
+
 #if COMPONENT_TOOLS_RP
 	#include "tools_rp/tools_rp.h"
 #endif
@@ -98,6 +106,10 @@ int main() {
 
 	#if COMPONENT_PLAYER
 		player::init();
+	#endif
+
+	#if COMPONENT_STORAGE
+		storage::init();
 	#endif
 
 	// LOGE("Error (red)");

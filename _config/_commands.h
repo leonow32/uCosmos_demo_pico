@@ -25,6 +25,10 @@
 	#include "player/player_demo.h"
 #endif
 
+#if COMPONENT_STORAGE
+	#include "storage/storage_demo.h"
+#endif
+
 #if COMPONENT_TOOLS_ESP32
 	#include "tools_esp32/tools_esp32.h"
 #endif
@@ -54,6 +58,10 @@ const command_struct command_list[] = {
 
 	#if COMPONENT_PLAYER
 		#include "player/player_demo.hxx"
+	#endif
+
+	#if COMPONENT_STORAGE
+		#include "storage/storage_demo.hxx"
 	#endif
 
 	#if COMPONENT_TOOLS_ESP32

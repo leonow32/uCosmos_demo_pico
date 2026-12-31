@@ -52,6 +52,9 @@ add_executable(rp_ucosmos
     "player/player_demo.cpp"
     "_config/player_melodies.cpp"
 
+    "storage/storage.cpp"
+    "storage/storage_demo.cpp"
+
     "tools_rp/tools_rp.cpp"
 
     "uCosmos/commands.cpp"
@@ -90,6 +93,7 @@ target_link_libraries(rp_ucosmos
     hardware_timer
     hardware_psram            # Tylko RP235x
     hardware_pwm
+    pico_flash
 )
 
 pico_add_extra_outputs(rp_ucosmos)
